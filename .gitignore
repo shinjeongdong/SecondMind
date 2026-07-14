@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# ChromaDB
+backend/chroma_db/
+
+# Environment
+.env
+backend/.env
+
+# IDE
+.idea/
+.vscode/
