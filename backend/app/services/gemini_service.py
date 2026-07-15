@@ -8,7 +8,7 @@ from google import genai
 GEMINI_MODEL = "gemini-2.5-flash"
 EMBEDDING_MODEL = "gemini-embedding-2"
 
-load_dotenv("backend/.env") #환경변수
+load_dotenv(".env") #환경변수
 
 client = genai.Client( #클라이언트 객체 반환
     api_key=os.getenv("GEMINI_API_KEY")
