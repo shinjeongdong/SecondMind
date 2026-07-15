@@ -51,7 +51,7 @@ def get_db():
         db.close()
 
 @app.post("/notes",response_model = NoteResponse)
-def create_note(
+def post_create_note(
     note: NoteRequest,
     db: Session = Depends(get_db),
 ):
@@ -61,25 +61,10 @@ def create_note(
     )
 
 @app.get("/notes",response_model = list[NoteResponse])
-def create_note(
+def get_create_note(
     db: Session = Depends(get_db),
 ):
     return get_notes_service(db)
-
-
-@app.get(
-    "/notes/{note_id}",
-    response_model=NoteResponse,
-)
-def get_note(
-    note_id: int,
-    db: Session = Depends(get_db),
-):
-    return get_note_by_id_service(
-        db=db,
-        note_id=note_id,
-    )
-
 
 @app.get(
     "/notes/{note_id}"
