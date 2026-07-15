@@ -12,6 +12,7 @@ backend/chroma_db/
 # Environment
 .env
 backend/.env
+*.zip
 
 # IDE
 .idea/
